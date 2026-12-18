@@ -1,4 +1,4 @@
-// curation-reviewed: 2026-11-03 | IANA NEWS through tzdata 2026f | CLDR 48
+// curation-reviewed: 2026-12-18 | IANA NEWS through tzdata 2026f | CLDR 48
 // audit: bun 1.4.4 (ICU 78.3), moment-timezone 0.6.6; browser checks:
 // chrome-headless-shell 156.0.8078.80; data PRs #1157, #1165, #1169 reviewed.
 // Canadian offsets match 2026d/e; labels retain CLDR's MDT/CDT, not CST/EST.
@@ -34,6 +34,7 @@ export const zoneAliases: Record<string, string> = {
 // but no CLDR metazone at all
 export const zoneAbbrOverrides: Record<string, string> = {
   'Europe/Istanbul': 'TRT',
+  'Asia/Colombo': 'SLST',
 };
 
 export const abbrOverrides: Record<string, string> = {
