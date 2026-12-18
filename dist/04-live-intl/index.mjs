@@ -121,7 +121,8 @@ var zoneAliases = {
   "Europe/Kirov": "Europe/Moscow"
 };
 var zoneAbbrOverrides = {
-  "Europe/Istanbul": "TRT"
+  "Europe/Istanbul": "TRT",
+  "Asia/Colombo": "SLST"
 };
 var abbrOverrides = {
   "Central European Standard Time": "CET",
